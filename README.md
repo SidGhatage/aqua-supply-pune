@@ -6,25 +6,16 @@ A responsive, business-focused website concept for a multi-brand packaged drinki
 
 ## Website Preview
 
-Add your own screenshots captured from the running website into the `screenshots/` folder, using these filenames. The image links below will display once the images have been added and pushed to GitHub.
+These are illustrative design previews for the website concept. They are not captured screenshots of the running browser build.
 
-| Preview | Screenshot filename |
-|---|---|
-| Homepage | `screenshots/homepage.png` |
-| Product catalogue | `screenshots/products.png` |
-| Bulk enquiry / event calculator | `screenshots/bulk-order.png` |
-| Mobile layout | `screenshots/mobile-view.png` |
-
-<!-- Uncomment the image previews after adding the screenshot files:
 ### Homepage
-![Homepage](screenshots/homepage.png)
-### Product Catalogue
-![Product catalogue](screenshots/products.png)
-### Bulk Enquiry
-![Bulk enquiry and estimator](screenshots/bulk-order.png)
-### Mobile View
-![Mobile responsive view](screenshots/mobile-view.png)
--->
+![Aqua Supply Pune homepage design](screenshots/homepage.png)
+
+### Product catalogue
+![Aqua Supply Pune product catalogue design](screenshots/products.png)
+
+### Mobile event estimator
+![Aqua Supply Pune mobile event estimator design](screenshots/mobile-event-estimator.png)
 
 ## Features
 
